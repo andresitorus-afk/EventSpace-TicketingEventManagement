@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="320" height="90" viewBox="0 0 320 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Exclusive EventSpace Logo - Hand-crafted Premium Design -->
+  <!-- Not generic/AI style: Custom geometric monogram with elegant asymmetry and subtle spotlight accent -->
+  
+  <!-- Subtle outer glow frame for exclusivity (soft premium feel) -->
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#BFA46F"/>
+    </linearGradient>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="1.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Icon Container - Elegant rounded square (modern premium, not circle cliché) -->
+  <rect x="8" y="8" width="68" height="68" rx="12" ry="12" fill="#161622" stroke="#D4AF37" stroke-width="1.8"/>
+  
+  <!-- Inner subtle texture line for depth (hand-crafted feel) -->
+  <rect x="12" y="12" width="60" height="60" rx="9" ry="9" fill="none" stroke="#D4AF37" stroke-width="0.6" stroke-opacity="0.25"/>
+
+  <!-- Monogram "ES" - Custom geometric + elegant -->
+  <!-- E part: Structured, architectural -->
+  <path d="M24 24 L24 58 M24 24 L48 24 M24 41 L44 41 M24 58 L48 58" 
+        stroke="#D4AF37" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- S part: Flowing yet precise, representing movement & space -->
+  <path d="M52 26 Q68 26 68 38 Q68 50 55 50 Q42 50 42 62 Q42 72 58 72" 
+        stroke="#D4AF37" stroke-width="4.2" stroke-linecap="round" fill="none"/>
+  
+  <!-- Subtle spotlight accent lines (unique, not common event icon) - 3 asymmetric beams -->
+  <line x1="76" y1="22" x2="92" y2="12" stroke="#D4AF37" stroke-width="1.8" stroke-opacity="0.7"/>
+  <line x1="76" y1="38" x2="95" y2="38" stroke="#D4AF37" stroke-width="1.8" stroke-opacity="0.5"/>
+  <line x1="76" y1="54" x2="90" y2="68" stroke="#D4AF37" stroke-width="1.8" stroke-opacity="0.7"/>
+
+  <!-- Small diamond accent (exclusive touch, like VIP spotlight) -->
+  <polygon points="82,35 85,32 88,35 85,38" fill="#D4AF37" fill-opacity="0.9"/>
+
+  <!-- Wordmark - EventSpace -->
+  <!-- "Event" elegant with refined tracking -->
+  <text x="105" y="42" 
+        font-family="Georgia, 'Playfair Display', 'Times New Roman', serif" 
+        font-size="26" font-weight="600" fill="#F8F1E3" letter-spacing="1.5">Event</text>
+  
+  <!-- "Space" modern clean with gold for premium separation -->
+  <text x="105" y="68" 
+        font-family="Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+        font-size="26" font-weight="500" fill="#D4AF37" letter-spacing="4.5">SPACE</text>
+
+  <!-- Elegant thin accent line under wordmark (subtle stage floor / horizon) -->
+  <line x1="105" y1="76" x2="305" y2="76" stroke="#D4AF37" stroke-width="0.9" stroke-opacity="0.35"/>
+  
+  <!-- Tiny exclusive detail: small diamond on the line center-right -->
+  <polygon points="265,74 267.5,71.5 270,74 267.5,76.5" fill="#D4AF37" fill-opacity="0.6"/>
+</svg>

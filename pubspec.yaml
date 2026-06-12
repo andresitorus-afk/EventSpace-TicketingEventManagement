@@ -1,0 +1,52 @@
+name: event_space
+description: EventSpace - Platform Management & E-Ticket Konser/Pameran Premium
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ==================== CORE ====================
+  cupertino_icons: ^1.0.6
+  mobile_scanner: ^5.2.3
+
+  # ==================== FIREBASE ====================
+  firebase_core: ^3.3.0
+  firebase_auth: ^5.1.1
+  cloud_firestore: ^5.2.1
+
+  # ==================== MEDIA & UPLOAD ====================
+  image_picker: ^1.1.2 # Untuk pilih gambar (poster event)
+  http: ^1.2.2 # Untuk upload ke Cloudinary & kirim Resend
+
+  # ==================== E-TICKET & QR ====================
+  qr_flutter: ^4.1.0 # Generate QR Code
+
+  # ==================== PDF TICKET ====================
+  pdf: ^3.10.8
+  printing: ^5.13.0
+
+  # ==================== UI / UX ====================
+  flutter_svg: ^2.0.10
+  google_fonts: ^6.2.1
+  intl: ^0.19.0 # Format tanggal & currency Indonesia
+
+  # ==================== STATE MANAGEMENT ====================
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo.svg
+    # Tambahkan nanti jika ada gambar lokal:
+    # - assets/images/

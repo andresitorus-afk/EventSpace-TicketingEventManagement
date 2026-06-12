@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "826019773773",
+    "project_id": "eventspace-bf200",
+    "storage_bucket": "eventspace-bf200.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:826019773773:android:b8d802b7bd6a211428cb04",
+        "android_client_info": {
+          "package_name": "com.andre.eventspace"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3wpFYkTssWRdnTypMjIuY3lxjzQTvlzU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:826019773773:android:444b3a1c8448a77228cb04",
+        "android_client_info": {
+          "package_name": "com.example.event_space"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3wpFYkTssWRdnTypMjIuY3lxjzQTvlzU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
